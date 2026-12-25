@@ -1,26 +1,22 @@
-<h1><img src="hero.svg" alt="Viet Nguyen" width="100%"></h1>
+<h1><img src="banner.png" alt="Viet Nguyen" width="100%"></h1>
 
-I'm a software engineer in Japan. I build VR and 360° video platforms, web apps and AI tools. Most of that work is private; this is what I build in the open.
+I'm a software engineer in Japan. I build web platforms, mobile apps, on-device AI, VR and live video, and software for connected devices. Client work stays private; these are my own projects.
 
-## [i18n-hunter](https://github.com/tiepviet/i18n-hunter)
+<p>
+<a href="https://ekiben.vietprohub.com/"><img src="cards/ekiben.png" width="49%" alt="Ekiben: a free block puzzle about station bento, played in the browser"></a>
+<a href="https://work.vietprohub.com/projects/kaiwa-coach"><img src="cards/kaiwa.png" width="49%" alt="Kaiwa Coach: scores Japanese pronunciation on the phone, with a Rust engine"></a>
+<a href="https://work.vietprohub.com/projects/rotavue"><img src="cards/rotavue.png" width="49%" alt="Rotavue: a desktop app that turns photos into a 360° view you can spin"></a>
+<a href="https://work.vietprohub.com/projects/sentinel-vision-edge"><img src="cards/sentinel.png" width="49%" alt="SentinelVision Edge: turns Raspberry Pi cameras into one security system"></a>
+<a href="https://work.vietprohub.com/projects/vietprostocks"><img src="cards/stocks.png" width="49%" alt="VietProStocks: cited answers about the Vietnamese stock market, on a Raspberry Pi"></a>
+<a href="https://github.com/tiepviet/i18n-hunter"><img src="cards/i18n.png" width="49%" alt="i18n-hunter: a command-line tool that moves hardcoded text in Vue apps into locale files"></a>
+</p>
 
-Finds the hardcoded strings in a Vue or React app, replaces them with i18n calls and adds the keys to your locale file.
+## I write about what broke
 
-```diff
-- <h1>User Information</h1>
-+ <h1>{t('src.lbl.user_information')}</h1>
-- <button type="button">Cancel Operation</button>
-+ <button type="button">{t('src.btn.cancel_operation')}</button>
-```
-
-It parses the AST instead of matching text, checks that the new code compiles before writing it, and can roll everything back. TypeScript, MIT.
-
-## [stock-screener](https://github.com/tiepviet/stock-screener)
-
-Screens, backtests and sends alerts for stocks on the Tokyo Stock Exchange. Python and Streamlit.
+- [Every AI-Run Publish Succeeded. The Article Had Been Wrong for 8 Days.](https://blog.vietprohub.com/posts/ai-delegation-01-scheduled-publish/)
+- [Never Grant XP Twice: Idempotent Rewards on Top of Hive](https://blog.vietprohub.com/posts/habit-haven-03-idempotent-rewards/)
+- [Scoring Japanese Pronunciation on the Phone: DTW, Rust, and the Bugs That Made It Real](https://blog.vietprohub.com/posts/kaiwa-coach-rust-speech-engine/)
 
 ## Say hello
 
-[LinkedIn](https://www.linkedin.com/in/tiepviet/) · [X](https://x.com/Vietnguyenq) · [Ko-fi](https://ko-fi.com/tiepviet)
-
-Found a bug, or a string i18n-hunter missed? [Open an issue](https://github.com/tiepviet/i18n-hunter/issues).
+[Website](https://tiepviet.github.io) · [LinkedIn](https://www.linkedin.com/in/tiepviet/) · [X](https://x.com/Vietnguyenq) · [VietProHub](https://vietprohub.com) · [Ko-fi](https://ko-fi.com/tiepviet)
