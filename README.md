@@ -1,27 +1,26 @@
-# Hi there 👋  
+<h1><img src="hero.svg" alt="Viet Nguyen" width="100%"></h1>
 
-- I am an **IT Software Engineer** passionate about exploring and building with the latest technologies in the IT field.  
-- My interests include **web development, mobile development, cloud computing, AI, IoT, game development, and automation**. I love solving complex problems and creating efficient solutions.  
-- My hobbies:  
-  - 📖 **Reading manga** – I enjoy a good story with immersive world-building.  
-  - 🎵 **Listening to music** – Always on the lookout for new tunes and genres.  
-  - 🎬 **Watching movies** – From sci-fi to action, I appreciate a great cinematic experience.  
-  - 📱 **Exploring mobile apps & tech** – Always curious about the latest innovations in mobile technology.  
-  - 🎮 **Playing & developing games** – I enjoy both gaming and experimenting with game development.  
-- I also love **open-source contributions** and sharing knowledge with the developer community.  
+I'm a software engineer in Japan. I build VR and 360° video platforms, web apps and AI tools. Most of that work is private; this is what I build in the open.
 
-### 📫 Connect with me:  
-- [Twitter/X](https://x.com/Vietnguyenq)  
-- (Add any other links: GitHub, LinkedIn, Blog, etc.)
-- ☕ Support me on [Ko-fi](https://ko-fi.com/tiepviet)
+## [i18n-hunter](https://github.com/tiepviet/i18n-hunter)
 
-## ⚡ Status
-<!-- <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=tiepviet&show_icons=true&count_private=true&theme=github_dark" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiepviet&show_icons=true&count_private=true&theme=github_dark" />
-</a>
-<br> -->
-[![Viet Nguyen's github stats](https://github-readme-stats.vercel.app/api?username=tiepviet&show_icons=true&count_private=true&theme=github_dark)](https://github.com/tiepviet/)
-[![Top used Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tiepviet&show_icons=true&count_private=true&theme=github_dark)](https://github.com/tiepviet/)
+Finds the hardcoded strings in a Vue or React app, replaces them with i18n calls and adds the keys to your locale file.
+
+```diff
+- <h1>User Information</h1>
++ <h1>{t('src.lbl.user_information')}</h1>
+- <button type="button">Cancel Operation</button>
++ <button type="button">{t('src.btn.cancel_operation')}</button>
+```
+
+It parses the AST instead of matching text, checks that the new code compiles before writing it, and can roll everything back. TypeScript, MIT.
+
+## [stock-screener](https://github.com/tiepviet/stock-screener)
+
+Screens, backtests and sends alerts for stocks on the Tokyo Stock Exchange. Python and Streamlit.
+
+## Say hello
+
+[LinkedIn](https://www.linkedin.com/in/tiepviet/) · [X](https://x.com/Vietnguyenq) · [Ko-fi](https://ko-fi.com/tiepviet)
+
+Found a bug, or a string i18n-hunter missed? [Open an issue](https://github.com/tiepviet/i18n-hunter/issues).
